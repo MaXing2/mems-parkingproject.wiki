@@ -22,7 +22,7 @@ Töltsük fel a webes rész forrásfájljait a webszerverünkre. Nyissuk meg a g
  `$db_host = '127.0.0.1'; \\ Az ip cím vagy host`\
  `$db_database = 'test'; \\ Az sql adatbázisunk neve`\
  `$db_user = 'root'; \\ Felhasználónév`\
- `$db_password = 'viktor'; \\ Jelszó`\
+ `$db_password = 'jelszo'; \\ Jelszó`\
 \
 Miután ezt megtettük, több dolgunk nincs, ezzel a résszel megvolnánk.
 
@@ -42,8 +42,8 @@ Minden megtalálható az Arduino IDE -n belül a könyvtár, illetve alaplap-kez
 Miután a szükséges könyvtárakat telepítettük, nyissuk meg a garage_projekt_esp forrásfájlt az Arduino IDE programmal, és a konfigurációs résznél írjuk át a következő értékeket:
 
 `String webcim = "http://192.168.1.150"; //Webcím megadása, ahol elérhetőek a webes fájlok`\
-`String wifi_ssid = "OpenWrt2"; //SSID megadása`\
-`String wifi_pw = "rexcarlos"; //Jelszó megadása`\
+`String wifi_ssid = "halozatneve"; //SSID megadása`\
+`String wifi_pw = "wifijelszo"; //Jelszó megadása`\
 `NewRemoteTransmitter transmitter(8709954, D2, 257, 3); //Dugaljak cím, pin, impulzus hossz megadása`
 
 Miután ezzel megvagyunk, töltsük fel a kódot az ESP8266 modulra.
