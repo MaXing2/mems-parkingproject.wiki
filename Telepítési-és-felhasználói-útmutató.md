@@ -1,5 +1,5 @@
 # Telepítési útmutató
-(A leírás értelmezése haladóbb informatikai ismereteket igényel)
+(A leírás értelmezése alapvető arduino, php, html ismereteket igényel)
 
 Előfeltételek:
 * XAMPP szolgáltatás csomag, vagy az azt tartalmazó szolgáltatások külön megléte (Apache, PHP, MySQL, PHPmyAdmin), és azok helyes konfigurációja
