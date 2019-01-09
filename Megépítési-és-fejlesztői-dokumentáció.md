@@ -62,7 +62,7 @@ Az összes használt szenzor hivatalos dokumentációja elérhető a neten, ami 
 A két eszköz között vezetékes kommunikáció van. Az UNO RX és TX portja van öszekötve az ESP két digitális portjával, ezen zajlik az adat fogadás és küldés. A SoftwareSerial könyvtár használatával nyitva van egy serial kommunikáció az UNO felé, így minden üzenetet megkapunk az ESP modulon, ami az UNO serial portjára megy ki. A parancsok relációs jelek között vannak, az értékek pedig utánuk követően szögletes zárójelben. Pl.: <tavolsag>[150]. A "tavolsag" parancs jelentése, hogy a távolságérzékelő szenzorok által mért értékeket küldi, a szögletes zárójelben pedig maga az érték látható, ami esetükben 150 cm. A kommunikáció ezen projektnél egyirányú, csak az UNO küld üzenetet az ESP -nek.
 
 ### Arduino UNO feladata
-Az Arduino UNO feladata, hogy a rácsatlakoztatott szenzorok értékeit kiolvassa, és továbbítsa az ESP felé egy előre meghatározott formában, majd ezeket az ESP értelmezés után feltölti őket az adatbázisba.\
+Az Arduino UNO feladata, hogy a rácsatlakoztatott szenzorok értékeit kiolvassa, és továbbítsa az ESP felé egy előre meghatározott formában, majd ezeket az ESP - értelmezés után - feltölti az adatbázisba.\
 Mért adatok az UNO által: 
 * távolságérzékelés\
 A távolságot biztonsági okokból két HC-SR04 szenzor méri, és a két szenzor által mért érték összehasonlításra kerül. Mindig a kisebb érték van figyelembe véve. Az érték továbbítása csak akkor történik meg, ha az előző értéktől maximum 60cm -vel tér el az új érték, valamint csakis akkor, ha az előző érték nem egyenlő az új értékkel. Ezzel elkerülhető az, hogy folyamatosan spammelve legyen a serial port, valamint ha érzékelő valamiért hibásan érzékel, akkor ne történjen irreálisan nagy ugrás. Pl.: Az autó folyamatosan közelíti meg az érzékelőt, így kijelenthető, hogy a egy-egy mérés között 60 centiméternél nagyobb távolságkülönbözet normál körülmények között nem lehet, ha igen, akkor valami zavarja az érzékelőt, és az érték nem lesz az adatbázisba rögzítve. A technológia sajnos nem engedi, hogy akár másodpercenként lehessen értéket frissíteni az adatbázisban az ESP modullal, így sajnos nem kivitelezhető valós időben az, hogy centiméter pontossággal mutassa az autó és a szenzor közti távolságot.\
@@ -95,6 +95,8 @@ Az RF Transmitter segítségével képes a dugaljakat be/kikapcsolni az adatbáz
 ### Weboldal
 
 A weboldal reszponzív, így könnyedén áttekinthető mobilról, laptopról vagy más egyéb eszközről egyaránt. Az állapotváltozások ajaxszal lettek megoldva, így  oldalfrissítést nem igényelnek. Az ikonok, mutatók, grafikonok valós időben követhetőek. A kódok magyarázatához külön leírás nem készül, de a sorok ott is kommentálva vannak, így azokból megérhető. A "Telepítési és felhasználói dokumentációban" elolvasható az egyes menüpontok leírása.
+
+Használt nyelvek: PHP, HTML, CSS, AJAX, Javascript
 
 ### Végszó:
 Biztonsági szempontból a projekt rendkívül kritizálható (SQL Injection, stb), de mivel nem volt elsődleges cél, így figyelmen kívül lett hagyva. A mobilon figyelmen kísérhető tolatás sajnos csak akkor lenne igazán megbízható, ha az adatbázisba sokkal gyorsabban lehetne frissíteni az adatokat. A ledek visszajelzésére viszont nyugodt szívvel lehet alapozni, hisz azok tényleg valós időben változnak.
