@@ -76,7 +76,15 @@ A Smart Garage felirat mellett látható 2 ikon, melyek kapcsolóként funkcion�
 A fűtéskapcsolással bekapcsolhatjuk a dugaljba dugott elektromos fűtőtestet. Amennyiben az automatizált fűtésszabályozás aktív, úgy a manuális fűtéskapcsolás inaktív, nem használható. Ki: <img src="https://i.imgur.com/SBfQi4t.png" width="32" height="32"> Be: <img src="https://i.imgur.com/dlr5V2f.png" width="32" height="32">
 
 **2. Parkolást segítő rendszer**\
-A "Parkolás" menüpont megnyitásával láthatunk egy autót és egy garázst ábrázoló grafikát. Ez szemlélteti, hogy az autónk milyen távol áll az érzékelőtől. 3 állapot van: 150 cm, 90 cm, 40 cm. Az érzékelőhöz való közeledéssel vagy távolodással automatikusan frissül az ábra, és segít nekünk a fal távolságának megbecslésében. Ha 40 centiméteren belül érünk, akkor az ábra pirossá válik azt jelezvén, hogy álljunk meg.
+A "Parkolás" menüpont megnyitásával láthatunk egy autót és egy garázst ábrázoló grafikát. Ez szemlélteti, hogy az autónk milyen távol áll az érzékelőtől. 3 állapot van: 150 cm, 90 cm, 40 cm. Az érzékelőhöz való közeledéssel vagy távolodással automatikusan frissül az ábra, és segít nekünk a fal távolságának megbecslésében. Ha 40 centiméteren belül érünk, akkor az ábra pirossá válik azt jelezvén, hogy álljunk meg. A parkolásban még segít a ledek nyújtotta visszajelzés is.\
+A ledek felgyulladása a távolsági értékek szerint:
+1. * zöld: 150 cm
+2. * zöld: 120 cm
+3. * sárga: 90 cm
+4. * sárga: 60 cm
+5. * piros: 40 cm
+6. * piros: 20 cm
+
 
 **3. Aktuális hőmérséklet, páratartalom, visszajelzés**\
 Az "Aktuális adatok" menüpont alatt látható 4 mutató, melyek a következőket mutatják ebben a sorrendben, valós időben:
